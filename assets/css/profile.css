@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1.text-center {
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #555;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background: #fff;
+}
+
+.card-header {
+    background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+    color: #fff;
+    padding: 15px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    border-radius: 10px 10px 0 0;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+.form-control {
+    border-radius: 20px;
+    border: 1px solid #ddd;
+}
+
+.btn-primary {
+    border-radius: 20px;
+    background-color: #6c63ff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #5148c9;
+}
+
+.table {
+    margin-top: 20px;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f2f2f2;
+}
+
+.table thead th {
+    background-color: #6c63ff;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.table td, .table th {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Custom Profile Section */
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.profile-info img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ddd;
+}
+
+.profile-info .user-details {
+    flex-grow: 1;
+}
+
+.profile-info .user-details h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.profile-info .user-details p {
+    margin: 0;
+    color: #777;
+}
+#returnHome {
+    margin-left: 100px;
+}
+.btn-close {
+    width: 20px;
+    height: 20px;
+    background-color: #6c63ff;
+    border-radius: 50%;
+    top: 20px;
+    left: 20px;
+    display: block;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-close:hover {
+    background-color: #c0392b;
+    transform: scale(1.2);
+}
